@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#3b2314"/>
+<path d="M132 185h224v125a92 92 0 0 1-92 92h-40a92 92 0 0 1-92-92V185Z" fill="#f4e7d7"/>
+<path d="M356 213h27a48 48 0 0 1 0 96h-27" fill="none" stroke="#f4e7d7" stroke-width="24"/>
+<path d="M188 138c-18-22 18-32 0-54M250 138c-18-22 18-32 0-54M312 138c-18-22 18-32 0-54" fill="none" stroke="#c79a6b" stroke-width="16" stroke-linecap="round"/>
+<text x="256" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="64" font-weight="700" fill="#3b2314">CO</text>
+</svg>
